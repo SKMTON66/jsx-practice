@@ -8,7 +8,7 @@ const Exercise2 = () => {
       {filteredDevices.map((device) => (
         <li key={device.id}>
           {device.name}
-          {device.price >= 1000 ? "💰 高級品" : "🛒 お買い得」"}
+          {device.price >= 1000 ? "💰 高級品" : "🛒 お買い得"}
         </li>
       ))}
     </ul>
